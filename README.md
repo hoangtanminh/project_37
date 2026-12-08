@@ -1,7 +1,7 @@
 # EcoSort AI — Bức tranh kỹ thuật
 
 Ứng dụng phân loại rác từ ảnh, cung cấp hướng dẫn xử lý, tài khoản người dùng, lịch sử quét và bảng xếp hạng. Backend Python/FastAPI phục vụ cả API lẫn trang HTML; mô hình ONNX được chạy cục bộ trong tiến trình backend, dữ liệu ứng dụng lưu trong MySQL.
-
+web chạy: https://project37-production-00aee531.up.railway.app/
 ## 1. Công nghệ sử dụng
 
 | Mảng | Công nghệ | Phiên bản được khai báo | Vai trò |
